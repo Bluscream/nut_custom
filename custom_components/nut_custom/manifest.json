@@ -1,0 +1,15 @@
+{
+  "domain": "nut_custom",
+  "name": "Network UPS Tools (NUT) Custom",
+  "codeowners": ["@bdraco", "@ollo69", "@pestevez", "@tdfountain"],
+  "config_flow": true,
+  "documentation": "https://github.com/Bluscream/x728-driver",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "loggers": ["aionut"],
+  "quality_scale": "platinum",
+  "requirements": ["aionut==4.3.4"],
+  "version": "1.0.0",
+  "zeroconf": ["_nut._tcp.local."]
+}
+

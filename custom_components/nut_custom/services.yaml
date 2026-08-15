@@ -1,0 +1,12 @@
+services:
+  run_command:
+    name: Run NUT Command
+    description: Execute an instant command on a Network UPS Tools (NUT) device.
+    fields:
+      command_name:
+        name: Command Name
+        description: The instant command to run (e.g. beeper.toggle, test.battery.start.quick, shutdown.return).
+        required: true
+        example: beeper.toggle
+        selector:
+          text:
